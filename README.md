@@ -1,31 +1,113 @@
-# Spam and Ham Message Classification
+# Spam and Ham Message Classification Using Machine Learning
 
-## About the Project
-This project classifies SMS messages into Spam and Ham (Legitimate) messages using Machine Learning and Natural Language Processing.
+## 📌 Project Overview
 
-## Objectives
-- Detect unwanted spam messages.
-- Identify legitimate messages.
-- Build a text classification model.
+This project focuses on classifying SMS messages into two categories: **Spam** and **Ham (Legitimate Messages)** using Machine Learning and Natural Language Processing (NLP).
 
-## Technologies Used
+The project uses different machine learning and deep learning algorithms to identify unwanted spam messages and distinguish them from genuine messages.
+
+## 🎯 Objectives
+
+- To identify spam and legitimate SMS messages.
+- To preprocess and analyze SMS text data.
+- To apply different Machine Learning and Deep Learning algorithms.
+- To compare the performance of different classification models.
+- To improve SMS message classification accuracy.
+
+## 🛠️ Technologies Used
+
 - Python
 - Google Colab
 - Pandas
 - NumPy
+- Matplotlib
+- Seaborn
 - Scikit-learn
-- NLP
+- TensorFlow / Keras
+- NLP (Natural Language Processing)
 
-## Project Workflow
-1. Dataset collection
-2. Data preprocessing
-3. Text cleaning
-4. Feature extraction
-5. Model training
-6. Spam and Ham prediction
+## 📂 Dataset Description
 
-## Output
-The trained model predicts whether a given SMS message is Spam or Ham.
+The project uses an SMS Spam Collection dataset (`spam.csv`).
 
-## Platform
-Google Colab
+**Dataset Details:**
+- Total messages: 5,572
+- Ham messages: 4,825
+- Spam messages: 747
+- Target column: `label`
+- Message column: `text`
+
+The dataset contains SMS messages classified as Spam or Ham.
+
+## 🔄 Project Workflow
+
+1. **Data Loading:** Import the SMS dataset using Pandas.
+2. **Data Preprocessing:** Remove unnecessary columns and rename the dataset columns.
+3. **Data Analysis:** Check missing values, duplicate records, and message distribution.
+4. **Exploratory Data Analysis:** Visualize spam and ham message counts using pie charts, bar charts, histograms, and boxplots.
+5. **Feature Extraction:** Convert text messages into numerical features using TF-IDF Vectorization.
+6. **Data Splitting:** Split the dataset into 80% training data and 20% testing data.
+7. **Model Training:** Train different classification algorithms.
+8. **Model Evaluation:** Evaluate models using accuracy, classification reports, and confusion matrices.
+9. **Model Comparison:** Compare the accuracy of all four models.
+
+## 🤖 Machine Learning and Deep Learning Models
+
+The following four models are implemented:
+
+1. Multinomial Naive Bayes
+2. Support Vector Machine (SVM)
+3. Deep Neural Network (DNN)
+4. Convolutional Neural Network (CNN)
+
+## 📊 Model Accuracy Comparison
+
+| Model | Accuracy |
+|---|---:|
+| Multinomial Naive Bayes | 96.68% |
+| Support Vector Machine | 97.94% |
+| Deep Neural Network | 98.12% |
+| Convolutional Neural Network | 98.03% |
+
+**Best Performing Model:** Deep Neural Network (DNN) with 98.12% accuracy.
+
+*Note: Accuracy values are based on the model comparison chart in the notebook.*
+
+## 📈 Evaluation Metrics
+
+The models are evaluated using:
+
+- Accuracy Score
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+
+## 📁 Project Structure
+
+```text
+Spam-Ham-Message-Classification/
+│
+├── Spam_Ham_Classification.ipynb
+├── spam.csv
+└── README.md
+```
+
+## ▶️ How to Run the Project
+
+1. Download or clone this GitHub repository.
+2. Open Google Colab.
+3. Upload `Spam_Ham_Classification.ipynb`.
+4. Upload `spam.csv` to the Colab session.
+5. Run the notebook cells sequentially.
+6. View the model performance and comparison results.
+
+## 🏁 Conclusion
+
+This project demonstrates how Machine Learning and Deep Learning techniques can be used to classify SMS messages as Spam or Ham.
+
+Among the four implemented models, the Deep Neural Network achieved the highest reported accuracy of 98.12%.
+
+## 👩‍💻 Project Platform
+
+Developed using Python in Google Colab.
